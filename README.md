@@ -1,4 +1,17 @@
-# Homebrew Tap for VectorCompiler (`manifold`)
+# Homebrew tap
+
+## Umbra
+
+Build the Apple Silicon developer preview from its checksummed source archive. Homebrew supplies Rust for the build. Review the formula before granting trust if prompted.
+
+```sh
+brew install Alphabetsoup16/tap/umbra
+"$(brew --prefix umbra)/bin/umbra" --version
+```
+
+Installation leaves all clients disconnected. Run `/opt/homebrew/opt/umbra/bin/umbra setup` to preview account-wide hooks. Read the [privacy guide](https://github.com/Alphabetsoup16/umbra/blob/main/docs/privacy.md) before connecting. Disconnect with `setup --remove` and review before adding `--apply` or uninstalling. History and grants remain local.
+
+## VectorCompiler (`manifold`)
 
 Install verified `manifold` (MCP server + CLI) and `vectorc` binaries:
 

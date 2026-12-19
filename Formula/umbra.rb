@@ -1,9 +1,9 @@
 class Umbra < Formula
   desc "Local workflow predictions and project memory for coding agents"
   homepage "https://github.com/Alphabetsoup16/umbra"
-  url "https://github.com/Alphabetsoup16/umbra/releases/download/v0.18.0/umbra-0.18.0-source.zip"
-  version "0.18.0"
-  sha256 "57616bbe762ccdde017ce2a6819b21b9d693f5a42f896ecd982d31c987a1bd4f"
+  url "https://github.com/Alphabetsoup16/umbra/releases/download/v0.19.0/umbra-0.19.0-source.zip"
+  version "0.19.0"
+  sha256 "ed6854844297f0cd8bc0678cf05c6e5b7095609c7b928705b2e8c5581552d25f"
   license "Apache-2.0"
 
   depends_on "rust" => :build
@@ -21,7 +21,7 @@ class Umbra < Formula
     <<~EOS
       Run umbra demo to try a prediction without connecting an agent.
       Preview optional account-wide hooks with #{opt_bin}/umbra setup.
-      Existing Predict stores stay silent. See umbra predict --help for controls.
+      Upgrades preserve your Predict setting. See umbra predict --help for controls.
     EOS
   end
 

@@ -2,7 +2,7 @@
 
 ## Umbra
 
-Build the Apple Silicon developer preview from its checksummed source archive. Homebrew supplies Rust for the build. Review the formula before granting trust if prompted.
+Build Umbra for Apple Silicon Macs from its checksummed source archive. Homebrew supplies Rust for the build. Review the formula before granting trust if prompted.
 
 ```sh
 brew install Alphabetsoup16/tap/umbra
@@ -11,7 +11,7 @@ brew install Alphabetsoup16/tap/umbra
 
 To upgrade an existing Homebrew installation, run `brew update` followed by `brew upgrade Alphabetsoup16/tap/umbra`. Upgrades preserve your Predict setting.
 
-Installation leaves agent settings unchanged. Run `/opt/homebrew/opt/umbra/bin/umbra setup` to preview account-wide hooks. Read the [privacy guide](https://github.com/Alphabetsoup16/umbra/blob/main/docs/privacy.md) before connecting. Disconnect with `setup --remove` and review before adding `--apply` or uninstalling. History and grants remain local.
+Installation leaves agent settings unchanged. Source context is opt-in per managed project and can send code to your agent provider. Run `/opt/homebrew/opt/umbra/bin/umbra setup` to preview account-wide hooks. Read the [privacy guide](https://github.com/Alphabetsoup16/umbra/blob/main/docs/privacy.md) before connecting. Disconnect with `setup --remove` and review before adding `--apply` or uninstalling. History and grants remain local.
 
 ## VectorCompiler (`manifold`)
 

@@ -1,9 +1,9 @@
 class Umbra < Formula
   desc "Local workflow predictions and project memory for coding agents"
   homepage "https://github.com/Alphabetsoup16/umbra"
-  url "https://github.com/Alphabetsoup16/umbra/releases/download/v3.2.0/umbra-3.2.0-source.zip"
-  version "3.2.0"
-  sha256 "a3948c9804d3386366818ca1f1870f57709f849b01597c48d46fcaa74c27f0c7"
+  url "https://github.com/Alphabetsoup16/umbra/releases/download/v3.3.0/umbra-3.3.0-source.zip"
+  version "3.3.0"
+  sha256 "7b8b34e074b4a3436557a1713874730795a62bda3824ea2687392b703c4ef929"
   license "Apache-2.0"
 
   depends_on "rust" => :build

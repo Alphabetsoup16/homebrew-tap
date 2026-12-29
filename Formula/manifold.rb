@@ -4,7 +4,7 @@
 class Manifold < Formula
   desc "Latent-first Wasm neural compiler, egg e-graph optimizer, and Z3 MCP/CLI"
   homepage "https://github.com/Alphabetsoup16/VectorComplier"
-  version "6.12.0"
+  version "6.15.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "z3" => :recommended
@@ -12,14 +12,14 @@ class Manifold < Formula
   on_macos do
     on_arm do
       url "https://github.com/Alphabetsoup16/VectorComplier/releases/download/v#{version}/manifold-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "b7047026f8c14a395df785106933627718e92e9b46634640195508c2d3bc604e"
+      sha256 "805334d23db93185634c41b3f251c7fab84497cad7a481216f2f8061da884922"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Alphabetsoup16/VectorComplier/releases/download/v#{version}/manifold-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d5825835cc1dd4cdd1408938e03e2c7f37cd03738620164157033506632eb6fc"
+      sha256 "9e029fd70e61f81cf04cf4933db19712d9228672e6d8b613a18a984d8bb873aa"
     end
   end
 

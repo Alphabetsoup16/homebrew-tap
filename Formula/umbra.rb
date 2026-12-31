@@ -1,18 +1,18 @@
 class Umbra < Formula
   desc "Local workflow predictions and project memory for coding agents"
   homepage "https://github.com/Alphabetsoup16/umbra"
-  url "https://github.com/Alphabetsoup16/umbra/releases/download/v6.0.1/umbra-6.0.1-source.zip"
-  version "6.0.1"
-  sha256 "3be349035310fe9357291099ac41970c38b020b0e813de60ffa85296a2239f89"
+  url "https://github.com/Alphabetsoup16/umbra/releases/download/v6.1.0/umbra-6.1.0-source.zip"
+  version "6.1.0"
+  sha256 "46a287cd60526f130e667960547f27b70e13fdf1f62dce9ed57bb6baaadd2e7c"
   license "Apache-2.0"
 
   depends_on "rust" => :build
-  depends_on :macos
   depends_on arch: :arm64
+  depends_on :macos
 
   def install
-    system "cargo", "build", "--release", "--locked", "--bin", "umbra-native"
-    bin.install "target/release/umbra-native" => "umbra"
+    system "cargo", "install", *std_cargo_args, "--bin", "umbra-native"
+    mv bin/"umbra-native", bin/"umbra"
     doc.install "LICENSE", "THIRD_PARTY_NOTICES.md", "SECURITY.md"
     (doc/"docs").install "docs/privacy.md"
   end
